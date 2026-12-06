@@ -4,6 +4,7 @@ import Quickshell.Io
 import Quickshell.Wayland
 import Quickshell.Hyprland
 import qs.Commons
+import qs.Commons as Commons
 
 // Persistent controls stay in the host. The current reef runs in an owned
 // renderer process, allowing aquarium-only Vulkan without restarting the shell.
@@ -121,7 +122,7 @@ Item {
   readonly property var bitPalette: {
     function luminance(c) { return c.r * .299 + c.g * .587 + c.b * .114 }
     function mix(a, b, t) { return Qt.rgba(a.r+(b.r-a.r)*t, a.g+(b.g-a.g)*t, a.b+(b.b-a.b)*t, 1) }
-    var a = Color.background, b = Color.foreground, accent = Color.accent
+    var a = Commons.Color.background, b = Commons.Color.foreground, accent = Commons.Color.accent
     var dark = luminance(a) < luminance(b) ? a : b
     var light = luminance(a) < luminance(b) ? b : a
     return [String(mix(dark,dark,0)), String(mix(mix(dark,light,1/3),accent,.30)),

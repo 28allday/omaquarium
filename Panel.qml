@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Dropdown content for the Omaquarium bar widget. Loaded by string URL into
@@ -16,7 +17,7 @@ Item {
   readonly property var service: widget ? widget.service : null
   readonly property bool keysBlocked: lightingDropdown.popupOpen || qualityDropdown.popupOpen || backendDropdown.popupOpen
 
-  readonly property color fg: bar ? bar.foreground : Color.foreground
+  readonly property color fg: bar ? bar.foreground : Commons.Color.foreground
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
   readonly property color dim: Qt.darker(fg, 1.5)
 

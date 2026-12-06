@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "nosignal.omaquarium",
   "name": "Omaquarium",
-  "version": "0.10.0-dev.8",
+  "version": "0.10.0-dev.9",
   "author": "Gavin Nugent",
   "license": "MIT",
   "description": "A developing photoreal reef with twenty animated fish, a cave moray, living plants and a dedicated Vulkan renderer.",
